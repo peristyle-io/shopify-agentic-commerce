@@ -1,0 +1,17 @@
+{
+  "name": "peristyle-shopify-skills",
+  "owner": {
+    "name": "Peristyle"
+  },
+  "metadata": {
+    "description": "Agent skills for Shopify stores, from Peristyle",
+    "version": "0.3.0"
+  },
+  "plugins": [
+    {
+      "name": "shopify-agentic-commerce",
+      "description": "Get a Shopify store ready for AI shopping agents: Shopify's AI channels (ChatGPT, Gemini, Copilot, Meta, Shop) and, for food stores, Peristyle Market and Peristyle Grocery Cart. Use when a store owner asks \"is my store ready for AI shopping\", \"how do I sell in ChatGPT\", \"audit my Shopify store for agentic commerce\" or \"set up Peristyle Market\".",
+      "source": "./"
+    }
+  ]
+}

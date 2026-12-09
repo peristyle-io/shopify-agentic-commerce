@@ -1,0 +1,24 @@
+{
+  "name": "shopify-agentic-commerce",
+  "displayName": "Shopify Agentic Commerce",
+  "version": "0.3.0",
+  "description": "Get a Shopify store ready for AI shopping agents: Shopify's AI channels (ChatGPT, Gemini, Copilot, Meta, Shop) and, for food stores, Peristyle Market and Peristyle Grocery Cart. Reads first, proposes every change, and changes nothing the owner hasn't approved.",
+  "author": {
+    "name": "Peristyle",
+    "url": "https://peristylelabs.com"
+  },
+  "homepage": "https://github.com/peristyle-io/shopify-agentic-commerce",
+  "repository": "https://github.com/peristyle-io/shopify-agentic-commerce",
+  "license": "MIT",
+  "keywords": [
+    "shopify",
+    "agentic-commerce",
+    "shopify-catalog",
+    "ucp",
+    "sidekick",
+    "food",
+    "recipes",
+    "peristyle"
+  ],
+  "skills": "./skills"
+}
