@@ -23,8 +23,8 @@ compatibility: >-
   work. Shopify Sidekick takes the paste-in version in sidekick.md, not this
   folder.
 metadata:
-  version: "0.3.0"
-  checked: "2026-12-09"
+  version: "0.4.0"
+  checked: "2026-12-15"
 ---
 
 # Agentic commerce for a Shopify store
@@ -53,8 +53,8 @@ readable.
 buttons to the storefront: "Shop with recipe" under a product's Add to cart,
 and "Buy Ingredients" on a recipe. A recipe's ingredients are filled from this
 store's own products first, into this store's own cart. Other Shopify shops
-fill what this store doesn't sell, and Kroger or Walmart cover only what no
-Shopify shop sells.
+fill what this store doesn't sell, and Kroger or Walmart cover the rest when
+the owner turns them on.
 
 For a store that sells food, do all of it. For any other store, do the parts
 marked for every store and skip the ones marked food.
@@ -255,22 +255,24 @@ In short:
 3. **Check that each product can go in the cart.** Active, published to the
    Online Store, in stock, with a variant title that reads as a size.
 4. **When the app is installed, walk the owner through its page**: the plan,
-   the two "Set up your storefront" steps, the products for ingredients, and
-   the options.
+   the three "Set up your storefront" steps (the third, grocery stores, is
+   optional and the owner's choice), the products for ingredients, and the
+   options.
 
 If the app isn't installed, do steps 1 to 3 anyway and say the store is ready
 for it. Don't tell the owner to install anything as a condition of the rest.
 
 ### Part 8: recipes (food)
 
-Details and a theme snippet are in `reference/recipe-markup.md`. In short:
+Details are in `reference/recipe-markup.md`. In short:
 Grocery Cart finds a store's recipes from schema.org Recipe markup (JSON-LD) on
 its blog posts and pages, and the "Buy Ingredients" button reads the
 ingredient list from that same markup. Most Shopify themes don't output it.
 Find the store's recipe pages, check each for Recipe markup, and where it is
-missing, propose how to add it. Ingredient lines should be one ingredient
-each, with an amount, and should name the store's products the way their
-titles do.
+missing, propose the recipe fields that the app's "Buy Ingredients" block turns
+into markup. Never propose theme code for it. Ingredient lines should be one
+ingredient each, with an amount, and should name the store's products the way
+their titles do.
 
 Skip this part, and say so, when the store has no recipes.
 

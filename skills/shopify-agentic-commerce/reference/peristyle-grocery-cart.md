@@ -29,11 +29,11 @@ Either way the shopper gives a ZIP and sees one page, filled in this order:
    the store's checkout.
 2. **Other Shopify shops**, for what this store doesn't sell, paid together in
    one Shop Pay checkout where Shopify allows.
-3. **Kroger or Walmart**, only for what no Shopify shop sells, and only the
-   ones the owner chose. With neither chosen, those lines are listed as "Also
-   needed".
+3. **Kroger or Walmart**, for the rest, and only the ones the owner turned on.
+   The shopper can also pick one over another shop, for things that don't ship
+   well. With neither on, those lines are listed as "Also needed".
 
-The buttons show once the store is on Starter or Growth (not Free). On Growth,
+The buttons show once the store has an active plan. On Growth,
 the page the buttons open also has an "Ask for changes" box: the shopper can
 take something out, swap a product, change amounts or servings, or add what's
 missing, and the list changes on screen.
@@ -158,15 +158,17 @@ it top to bottom:
 1. **Plan.** Shoppers see the buttons once the store has an active plan.
    **Choose a plan** or **Change plan** opens Shopify's plan page. Billing is
    through Shopify. Don't choose a plan for the owner.
-2. **Set up your storefront.** Two steps, each a button that opens the theme
-   editor at the right place. The owner saves in the editor after each.
+2. **Set up your storefront.** Three steps. The first two are buttons that open
+   the theme editor at the right place. The owner saves in the editor after each.
    - "1. Add 'Shop with recipe' to product pages": **Add to product page**.
    - "2. Add 'Buy Ingredients' to recipe posts": **Add to blog posts**. The
      block can also be added to pages and product pages in the theme editor.
+   - "3. Choose grocery stores (optional)": Kroger, Walmart, both or neither.
+     Both start off, and it is the owner's choice. With neither, shoppers see a
+     list of what else the recipe needs.
 3. **Your products in recipes.** The list from step 2.
-4. **Options.** Automatic matching; a **Note for shoppers** (up to 300
-   characters: shipping limits, minimums, pickup days); and **Groceries**,
-   which of Kroger and Walmart to offer for what no Shopify shop sells.
+4. **Options.** Automatic matching and a **Note for shoppers** (up to 300
+   characters: shipping limits, minimums, pickup days).
 
 The buttons copy the theme's own Add to cart button. Their label, style and
 colors are settings on each block in the theme editor. The bottom of the app's

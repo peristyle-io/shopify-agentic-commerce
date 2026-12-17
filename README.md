@@ -95,7 +95,7 @@ Everything is read-only and needs no key.
 | `reference/shopify-ai-channels.md` | Shopify's AI channels: eligibility, Shopify Catalog, the knowledge base, checkout, agent files, with links to Shopify's pages |
 | `reference/peristyle-market.md` | What Peristyle Market reads and how to set it |
 | `reference/peristyle-grocery-cart.md` | How a recipe line finds a store's product, and the app's page |
-| `reference/recipe-markup.md` | Recipe JSON-LD: what is read, a Custom Liquid block, the recipe check |
+| `reference/recipe-markup.md` | Recipe JSON-LD: what is read, the fields the app turns into markup, the recipe check |
 | `reference/admin-api.md` | Read-only queries, and how to apply approved changes |
 | `sidekick.md` | The whole setup as one paste for Shopify Sidekick |
 

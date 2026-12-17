@@ -6,7 +6,7 @@
 - What is read
 - Writing ingredient lines
 - Finding and checking the store's recipes
-- Adding the markup to a Shopify theme
+- Adding the markup
 - After it is published
 
 ## Why markup
@@ -90,76 +90,46 @@ recipe doesn't use.
 3. Report: how many recipe pages, how many carry Recipe markup, and for the
    ones that do, which lines didn't parse.
 
-## Adding the markup to a Shopify theme
+## Adding the markup
 
-There are three ways. Prefer the first that fits the store.
+No theme code is needed, and none should be added: don't propose a Custom
+Liquid section, a snippet or an edit to the theme. There are two ways. Prefer
+the first that fits the store.
 
 **A recipe app or theme that already outputs it.** If the store uses a recipe
 app, check its pages first: many output Recipe markup and nothing needs adding.
-If a page has it and lines are wrong, fix the lines in that app.
+If a page has it and lines are wrong, fix the lines in that app. Where the
+store also uses the "Buy Ingredients" block, turn off **Add recipe markup** in
+the block's settings, so the page doesn't carry two recipes.
 
-**Metafields plus a Custom Liquid block.** Needs no theme code edit, and the
-owner keeps writing recipes in the admin.
+**The "Buy Ingredients" block, from fields on the post.** The block comes with
+the Peristyle Grocery Cart app. It writes the Recipe markup itself from these
+fields, and the owner keeps writing recipes in the admin.
 
-1. In Settings > Custom data > Blog posts, add definitions:
-   - `custom.recipe_ingredients`: single line text, list of values
+1. In Settings > Custom data > Blog posts, add definitions with exactly these
+   names:
+   - `custom.recipe_ingredients`: single line text, list of values (required)
    - `custom.recipe_steps`: single line text (or multi-line), list of values
    - `custom.recipe_yield`: single line text ("4 servings")
    - `custom.recipe_total_time`: single line text, an ISO 8601 duration ("PT30M")
 2. Fill them in on each recipe post, copying the ingredient list from the post
    itself, one ingredient per value.
-3. In the theme editor, open the blog post template and add a **Custom Liquid**
-   section with this, adjusted to the store:
+3. Add the block once, to the blog post template: in the app, **Add to blog
+   posts**, or in the theme editor, Add block > Apps > **Buy Ingredients**.
+   Save. Leave **Add recipe markup** on.
 
-```liquid
-{%- assign ingredients = article.metafields.custom.recipe_ingredients.value -%}
-{%- if ingredients != blank -%}
-  {%- assign steps = article.metafields.custom.recipe_steps.value -%}
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Recipe",
-    "name": {{ article.title | json }},
-    "author": { "@type": "Organization", "name": {{ shop.name | json }}, "url": {{ shop.url | json }} },
-    "datePublished": {{ article.published_at | date: "%Y-%m-%d" | json }},
-    {%- if article.image %}
-    "image": {{ article.image | image_url: width: 1200 | prepend: "https:" | json }},
-    {%- endif %}
-    {%- if article.excerpt != blank %}
-    "description": {{ article.excerpt | strip_html | strip | json }},
-    {%- endif %}
-    {%- if article.metafields.custom.recipe_yield.value != blank %}
-    "recipeYield": {{ article.metafields.custom.recipe_yield.value | json }},
-    {%- endif %}
-    {%- if article.metafields.custom.recipe_total_time.value != blank %}
-    "totalTime": {{ article.metafields.custom.recipe_total_time.value | json }},
-    {%- endif %}
-    {%- if steps != blank %}
-    "recipeInstructions": [
-      {%- for step in steps %}
-      { "@type": "HowToStep", "text": {{ step | json }} }{% unless forloop.last %},{% endunless %}
-      {%- endfor %}
-    ],
-    {%- endif %}
-    "recipeIngredient": {{ ingredients | json }}
-  }
-  </script>
-{%- endif -%}
-```
+The title, photo, date and excerpt come from the post, and the author is the
+store. A post with no ingredients filled in gets no markup, so ordinary blog
+posts are untouched. The markup doesn't depend on a plan: without one, shoppers
+don't see the button and the page still carries the markup. Recipes kept on
+pages work the same way, with the definitions under Pages and the block on the
+page template.
 
-The block prints nothing on a post with no ingredients filled in, so ordinary
-blog posts are untouched. It is a starting point: the theme's own objects and
-the metafield names can differ, and the result must be checked (below) before
-it is called done. Recipes kept on pages instead of blog posts use `page` in
-place of `article`, with definitions under Pages.
+A store without the app can do steps 1 and 2 now. The markup appears when the
+block is added.
 
-**A theme code edit** (a snippet rendered from the article template) does the
-same and belongs to whoever maintains the theme. Propose it; don't edit a live
-theme. Work on a duplicate theme and let the owner publish it.
-
-Whichever way, the ingredient list a reader sees and the one in the markup
-should come from the same place, so they can't drift apart. With the metafield
-way, the theme can also print the visible list from the metafield.
+The ingredient list a reader sees and the one in the fields should say the same
+thing. When the owner changes one, change the other.
 
 ## After it is published
 
