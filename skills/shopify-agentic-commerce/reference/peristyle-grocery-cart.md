@@ -31,7 +31,9 @@ Either way the shopper sees one page, filled in this order:
    the owner turned on. With neither on, those lines are listed as "Also
    needed".
 
-Products from other Shopify shops are never shown on this store's pages.
+Another Shopify store's products show only if the owner adds it under Partner
+stores and that store approves in its own copy of the app. The partner gets the
+sale. Never add or approve a partner without the owner's say-so.
 
 The buttons show once the store has an active plan. On Growth,
 the page the buttons open also has an "Ask for changes" box: the shopper can
