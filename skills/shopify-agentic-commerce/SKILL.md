@@ -23,7 +23,7 @@ compatibility: >-
   work. Shopify Sidekick takes the paste-in version in sidekick.md, not this
   folder.
 metadata:
-  version: "0.4.1"
+  version: "0.4.2"
   checked: "2026-12-15"
 ---
 

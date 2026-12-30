@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Agent skills for Shopify stores, from Peristyle",
-    "version": "0.4.1"
+    "version": "0.4.2"
   },
   "plugins": [
     {
