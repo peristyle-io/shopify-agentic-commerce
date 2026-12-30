@@ -23,7 +23,7 @@ compatibility: >-
   work. Shopify Sidekick takes the paste-in version in sidekick.md, not this
   folder.
 metadata:
-  version: "0.4.0"
+  version: "0.4.2"
   checked: "2026-12-15"
 ---
 
@@ -52,9 +52,8 @@ readable.
 **Peristyle Grocery Cart** is a Shopify app for food stores. It adds two
 buttons to the storefront: "Shop with recipe" under a product's Add to cart,
 and "Buy Ingredients" on a recipe. A recipe's ingredients are filled from this
-store's own products first, into this store's own cart. Other Shopify shops
-fill what this store doesn't sell, and Kroger or Walmart cover the rest when
-the owner turns them on.
+store's own products first, into this store's own cart. Kroger or Walmart
+cover what this store doesn't sell when the owner turns them on.
 
 For a store that sells food, do all of it. For any other store, do the parts
 marked for every store and skip the ones marked food.

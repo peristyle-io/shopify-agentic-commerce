@@ -23,15 +23,17 @@ widget in the corner of the store, no app embed to switch on.
 - **Buy Ingredients**, on a recipe post or page. A tap lays out everything the
   recipe needs.
 
-Either way the shopper gives a ZIP and sees one page, filled in this order:
+Either way the shopper sees one page, filled in this order:
 
 1. **This store's products**, added to this store's own cart. The sale stays on
    the store's checkout.
-2. **Other Shopify shops**, for what this store doesn't sell, paid together in
-   one Shop Pay checkout where Shopify allows.
-3. **Kroger or Walmart**, for the rest, and only the ones the owner turned on.
-   The shopper can also pick one over another shop, for things that don't ship
-   well. With neither on, those lines are listed as "Also needed".
+2. **Kroger or Walmart**, for what this store doesn't sell, and only the ones
+   the owner turned on. With neither on, those lines are listed as "Also
+   needed".
+
+Another Shopify store's products show only if the owner adds it under Partner
+stores and that store approves in its own copy of the app. The partner gets the
+sale. Never add or approve a partner without the owner's say-so.
 
 The buttons show once the store has an active plan. On Growth,
 the page the buttons open also has an "Ask for changes" box: the shopper can
@@ -60,7 +62,7 @@ honey"), in this order:
 
 Plurals, capitals and apostrophes don't matter. Sizes and words like "of" and
 "with" are ignored. A sold-out variant gives way to the next one in stock; when
-all are sold out the line goes on to other shops.
+all are sold out the line goes on to the grocery store, or to "Also needed".
 
 What this means in practice, checked against the matcher:
 
